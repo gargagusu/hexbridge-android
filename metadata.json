@@ -1,0 +1,6 @@
+{
+  "name": "HexBridge",
+  "description": "HexBridge — PC köprüsü, lobi yönetimi, canlı maç takibi ve yapay zekâ koçluk asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

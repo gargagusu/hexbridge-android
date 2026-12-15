@@ -1,0 +1,52 @@
+{
+  "Top": [
+    "Aatrox",
+    "Darius",
+    "Garen",
+    "Jax",
+    "Camille",
+    "Mordekaiser",
+    "Renekton",
+    "Fiora"
+  ],
+  "Jungle": [
+    "Viego",
+    "LeeSin",
+    "Amumu",
+    "JarvanIV",
+    "Vi",
+    "Graves",
+    "Khazix",
+    "Nocturne"
+  ],
+  "Mid": [
+    "Ahri",
+    "Orianna",
+    "Yasuo",
+    "Zed",
+    "Syndra",
+    "Viktor",
+    "Lux",
+    "Akali"
+  ],
+  "ADC": [
+    "Jinx",
+    "Caitlyn",
+    "Ezreal",
+    "Kaisa",
+    "MissFortune",
+    "Ashe",
+    "Lucian",
+    "Jhin"
+  ],
+  "Support": [
+    "Thresh",
+    "Nautilus",
+    "Lulu",
+    "Nami",
+    "Leona",
+    "Karma",
+    "Braum",
+    "Janna"
+  ]
+}

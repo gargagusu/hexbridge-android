@@ -1,0 +1,67 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+/build
+app/build/
+
+# Gradle files
+.gradle/
+.kotlin/
+build/
+
+# Local configuration & secrets (NEVER commit)
+local.properties
+google-services.json
+**/google-services.json
+bridge_config.json
+.env
+.env.*
+!.env.example
+secrets.properties
+apikey.properties
+*.secret
+*.token
+
+# Signing keys & keystores (NEVER commit)
+*.keystore
+*.jks
+*.p12
+*.pem
+debug.keystore
+my-upload-key.jks
+
+# AI Studio & IDE files
+.aistudio/
+.android-preview/
+*.iml
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.vscode/
+
+# Proguard / Captures / Native
+proguard/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
